@@ -26,7 +26,7 @@ Recently, I've been focused on building API-driven applications, improving my Ja
 - Writing cleaner code
 - Getting better at debugging
 - Learning how larger applications are structured
-- Preparing for React
+
 
 ---
 
